@@ -1,4 +1,4 @@
-faithxness/faithx.mhd
+faithxness/faithxmhd
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0d1117,100:00ff41&height=200&section=header&text=faithxness&fontSize=72&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=software%20%E2%80%A2%20systems%20%E2%80%A2%20hardware%20%E2%80%A2%20engineering&descAlignY=58&descSize=16&fontFamily=Fira+Code" width="100%"/>
@@ -124,13 +124,13 @@ I'm still early in the journey, and there's a lot I don't know yet. That's kind 
 ### `$ contact --all`
 
 <p align="center">
-  <a href="https://github.com/faithxness">
+  <a href="https://github.com/faithxmhd">
     <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00ff41"/>
   </a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+  <a href="https://www.linkedin.com/in/muhammad-u-366348457/">
     <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ff41"/>
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:faithxness@gmail.com">
     <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff41"/>
   </a>
 </p>
