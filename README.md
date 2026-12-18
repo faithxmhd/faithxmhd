@@ -1,4 +1,4 @@
-# faithxness — GitHub Profile
+faithxness/faithx.mhd
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0d1117,100:00ff41&height=200&section=header&text=faithxness&fontSize=72&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=software%20%E2%80%A2%20systems%20%E2%80%A2%20hardware%20%E2%80%A2%20engineering&descAlignY=58&descSize=16&fontFamily=Fira+Code" width="100%"/>
