@@ -1,75 +1,51 @@
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                    faithxness  •  GitHub Profile                        -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!--                       faithxness • GitHub Profile                  -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
 
-<!-- Optional retro banner — swap the src if it ever 404s -->
 <p align="center">
-  <img src="https://shortpixel.com/blog/wp-content/uploads/2023/12/nyan-cat.gif" width="100%" alt="banner">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0d1117,100:00ff41&height=200&section=header&text=faithxness&fontSize=72&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=systems%20%E2%80%A2%20software%20%E2%80%A2%20hardware%20%E2%80%A2%20iot&descAlignY=58&descSize=16&fontFamily=Fira+Code" width="100%"/>
 </p>
 
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                        A N I M A T E D   H E A D E R                    -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<p align="center">
+  <img src="https://no-cdn.shortpixel.ai/client/to_avif,q_lossy,ret_wait/https://shortpixel.com/blog/wp-content/uploads/2023/12/nyan-cat.gif" width="100%">
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=700&color=00FF41&background=0D1117&center=true&vCenter=true&width=680&lines=faithxness%40arch%3A~%24+whoami;faithxness;faithxness%40arch%3A~%24+cat+~%2Fprofile;16+%E2%80%A2+Kerala%2C+India;i+use+arch+btw;sudo+make+me+a+sandwich" />
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:00d9ff&height=220&section=header&text=faithxness&fontSize=70&fontColor=00d9ff&fontAlignY=36&desc=Systems%20%E2%80%A2%20Software%20%E2%80%A2%20Hardware%20%E2%80%A2%20IoT&descAlignY=57&descSize=18&animation=fadeIn" alt="header" />
+---
 
-<a href="https://github.com/faithxness">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=00D9FF&center=true&vCenter=true&width=680&lines=%3E+Building+things+that+run+on+silicon;%3E+Breaking+things+to+learn+how+they+work;%3E+sudo+make+me+a+sandwich;%3E+Segfaults+are+just+aggressive+feedback" alt="Typing SVG" />
-</a>
+### `$ whoami`
 
-<br>
+```bash
+faithxness@arch ~ $ whoami
+faithxness
 
-**16 • Kerala, India**
-<br>
-<sub>Systems • Software • Hardware • IoT</sub>
+faithxness@arch ~ $ uname -a
+Linux faithxness 6.x #1 SMP PREEMPT_DYNAMIC x86_64 GNU/Linux
 
-<br><br>
+faithxness@arch ~ $ cat ~/.profile
+16 • Kerala, India
+Systems • Software • Hardware • IoT
 
-<!-- ─────────────  SOCIAL BADGES  ───────────── -->
+faithxness@arch ~ $ echo $PHILOSOPHY
+build → break → debug → rebuild
 
-<a href="https://linkedin.com/in/YOUR_HANDLE">
-  <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00d9ff" />
-</a>
-<a href="mailto:you@example.com">
-  <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=protonmail&logoColor=00d9ff" />
-</a>
-<a href="https://your-website.dev">
-  <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=firefox&logoColor=00d9ff" />
-</a>
-<a href="https://twitter.com/YOUR_HANDLE">
-  <img src="https://img.shields.io/badge/Twitter-0d1117?style=for-the-badge&logo=x&logoColor=00d9ff" />
-</a>
+faithxness@arch ~ $ uptime
+up forever, 1 user, load average: 0.42, 0.69, 1.337
 
-<br><br>
+faithxness@arch ~ $ sudo make me a sandwich
+[sudo] password for faithxness: ********
+okay, fine. 🥪
 
-<img src="https://komarev.com/ghpvc/?username=faithxness&label=Profile%20views&color=00d9ff&style=flat-square" alt="views" />
+faithxness@arch ~ $ neofetch
+        /\          faithxness@arch
+       /  \         ---------------
+      /\   \        OS:       Arch Linux x86_64
+     /      \       Kernel:   6.x-custom
+    /   ,,   \      Shell:    bash 5.x
+   /   |  |  -\     Uptime:   forever
+  /_-''    ''-_\    Focus:    systems • software • hardware • iot
 
-</div>
-
-<br>
-
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                              A B O U T                                  -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-### <samp>❯ whoami</samp>
-
-</div>
-
-I work across **software, hardware, and operating systems**.
-Most of my learning happens through **building, breaking, debugging, and rebuilding**.
-
-```ts
-const me = {
-  handle:    "faithxness",
-  role:      "Full-Stack Dev × Hardware Engineer",
-  languages: ["C", "C++", "Python", "Bash", "Kotlin", "Swift", "JS"],
-  hardware:  ["PCB Design", "Embedded C", "ARM", "RISC-V", "FPGA"],
-  os:        "Arch btw 🐧",
-  currently: "Building something that blinks at 3 AM",
-  motto:     "If it ain't broke, it doesn't have enough features yet.",
-};
+faithxness@arch ~ $ _
