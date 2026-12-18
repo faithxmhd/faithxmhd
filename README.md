@@ -1,5 +1,8 @@
 <!-- ═══════════════════════════════════════════════════════════════════ -->
-<!--                       faithxness • GitHub Profile                  -->
+<!--                    faithxness • GitHub Profile                     -->
+<!--   Fill in the <placeholders> before pushing.                      -->
+<!--   Note: profile name is "faithxness", stats use "faithxmhd" —      -->
+<!--   make them match or the stats cards will 404.                     -->
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
 <p align="center">
@@ -11,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=700&color=00FF41&background=0D1117&center=true&vCenter=true&width=680&lines=faithxness%40arch%3A~%24+whoami;faithxness;faithxness%40arch%3A~%24+cat+~%2Fprofile;16+%E2%80%A2+Kerala%2C+India;i+use+arch+btw;sudo+make+me+a+sandwich" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=600&color=00FF41&background=0D1117&center=true&vCenter=true&width=620&lines=faithxness%40arch%3A~%24+whoami;faithxness;systems+%E2%80%A2+software+%E2%80%A2+hardware+%E2%80%A2+iot;i+use+arch+btw" />
 </p>
 
 ---
@@ -22,30 +25,25 @@
 faithxness@arch ~ $ whoami
 faithxness
 
-faithxness@arch ~ $ uname -a
-Linux faithxness 6.x #1 SMP PREEMPT_DYNAMIC x86_64 GNU/Linux
-
 faithxness@arch ~ $ cat ~/.profile
 16 • Kerala, India
-Systems • Software • Hardware • IoT
-
-faithxness@arch ~ $ echo $PHILOSOPHY
-build → break → debug → rebuild
-
-faithxness@arch ~ $ uptime
-up forever, 1 user, load average: 0.42, 0.69, 1.337
-
-faithxness@arch ~ $ sudo make me a sandwich
-[sudo] password for faithxness: ********
-okay, fine. 🥪
+I build across software, hardware, and operating systems.
+Most of what I know comes from building, breaking, debugging, and rebuilding.
 
 faithxness@arch ~ $ neofetch
         /\          faithxness@arch
        /  \         ---------------
-      /\   \        OS:       Arch Linux x86_64
-     /      \       Kernel:   6.x-custom
-    /   ,,   \      Shell:    bash 5.x
-   /   |  |  -\     Uptime:   forever
-  /_-''    ''-_\    Focus:    systems • software • hardware • iot
+      /\   \        OS:      Arch Linux x86_64
+     /      \       Kernel:  6.x
+    /   ,,   \      Shell:   bash
+   /   |  |  -\     Uptime:  3 hours
+  /_-''    ''-_\    Focus:   systems • software • hardware • iot
+
+faithxness@arch ~ $ echo $PHILOSOPHY
+build → break → debug → rebuild
+
+faithxness@arch ~ $ sudo make me a sandwich
+[sudo] password for faithxness: ********
+okay, fine. 🥪
 
 faithxness@arch ~ $ _
