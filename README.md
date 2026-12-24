@@ -45,7 +45,7 @@ faithxness@arch ~ $
       /\   \        OS:        Arch Linux / Windows
      /      \       Location:  Kerala, India
     /   ,,   \      Role:      Student / Developer
-   /   |  |  -\     Experience: Self-taught
+   /   |  |  -\     Experience: Self-taught 6 Years Experience
   /_-''    ''-_\    Editor:    VS Code
                     Shell:     Bash / PowerShell
                     Languages: Python, Lua, C/C++
